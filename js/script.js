@@ -19,7 +19,27 @@
 // =========================================================
 
 // ===== MENU =====
+const bouton = document.querySelector(".menu-toggle");
+const menu = document.querySelector("#menu-principal");
+const mobile = window.matchMedia("(max-width: 960px)");
 
+if (bouton && menu) {
+  function adapterMenu() {
+    bouton.hidden = !mobile.matches;
+    menu.hidden = mobile.matches;
+    bouton.setAttribute("aria-expanded", "false");
+  }
+
+  bouton.addEventListener("click", () => {
+    const estOuvert = bouton.getAttribute("aria-expanded") === "true";
+
+    menu.hidden = estOuvert;
+    bouton.setAttribute("aria-expanded", String(!estOuvert));
+  });
+
+  mobile.addEventListener("change", adapterMenu);
+  adapterMenu();
+}
 
 // ===== OUTIL DE RECOMMANDATION (pages/recommandation.html) =====
 
