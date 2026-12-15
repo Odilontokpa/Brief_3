@@ -12,10 +12,14 @@
 <body>
   <header class="barNav">
     <figure class="logo">
-      <img src="images/drone.jpg" alt="" width="100" height="100">
+      <img src="images/drone.jpg" alt="">
     <span >CartoDrone</span>
     </figure>
-    <nav aria-label="Menu principal">
+    <button class="menu-toggle" type="button"
+            aria-controls="menu-principal" aria-expanded="false" hidden>
+      <span aria-hidden="true">☰ </span>Menu
+    </button>
+    <nav id="menu-principal" aria-label="Menu principal">
       <ul class="menu">
         <li><a href="index.html" aria-current="page">Accueil</a></li>
         <li><a href="pages/cartographie.html">Cartographie</a></li>
@@ -30,7 +34,7 @@
    
   <main>
     <h1>CartoDrone</h1>
-    <section>
+    <section class="intro-accueil">
       <div>
         <h2>Cartographie par drone et analyse du sol</h2>
         <p>Le drone au service d'une agriculture de précision pour optimiser la productivité.</p>
@@ -39,10 +43,32 @@
         <img src="images/imgAccueil.jpg" alt="drone">
       </div>
     </section>
-    <buton class=a>
+    <div class=a>
         <a class="b" href="pages/contact.html">NOUS CONTACTER</a>
-        <a  class="c" href="pages/cartographie.html">NOS MISSIONS</a>
-      </buton>
+        <a  class="b" href="pages/cartographie.html">NOS MISSIONS</a>
+    </div>
+
+    
+    <section class="a-propos">
+      <p class="repere">A propos</p>
+      <div  class="grille">
+        <div>
+        <h2 id="h2">
+          L'agriculture de précision commence par la collete de données fiables
+        </h2>
+        <p>
+          Grâce à un drone équipé de capteurs avancés, nous réalisons des missions de cartographie et d'analyse du sol pour optimiser chaque décision sur vos parcelles.
+        </p>
+      </div>
+      <div class="a-propos-image">
+        <img src="images/carto.jpg" alt="cartographie par drone">
+      </div>
+      <div class="a">
+        <a class="b" href="pages/a-propos.html">En savoir plus sur le projet</a>
+      </div>
+    </div>
+      
+    </section>
     
     
     <!-- TODO :
