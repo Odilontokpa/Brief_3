@@ -84,7 +84,7 @@ img { display: block; max-width: 100%; }
   white-space: nowrap;
 }
 
-.menu-toggle {
+.menu-deroulant {
   display: inline-flex;
   align-items: center;
   gap: 10px;
@@ -100,9 +100,9 @@ img { display: block; max-width: 100%; }
   cursor: pointer;
 }
 
-.menu-toggle span { display: none; }
+.menu-deroulant span { display: none; }
 
-.menu-toggle::after {
+.menu-deroulant::after {
   content: "";
   width: 7px;
   height: 7px;
@@ -111,7 +111,7 @@ img { display: block; max-width: 100%; }
   transform: translateY(-2px) rotate(45deg);
 }
 
-.menu-toggle[aria-expanded="true"]::after {
+.menu-deroulant[aria-expanded="true"]::after {
   transform: translateY(2px) rotate(225deg);
 }
 
@@ -260,6 +260,20 @@ img { display: block; max-width: 100%; }
 
 
 /* ===== FORMULAIRES ===== */
+label,
+textarea {
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+}
+
+textarea {
+  padding: 10px;
+  max-width: 100%;
+  line-height: 1.5;
+  border-radius: 5px;
+  border: 1px solid #cccccc;
+  box-shadow: 1px 1px 1px #999999;
+}
 
 
 /* ===== PIED DE PAGE ===== */
@@ -270,6 +284,12 @@ footer{
   width: 100%;
   background-color: #F2E9D8;
   color: black;
+  line-height: 30px;
+}
+
+.footer ul {
+  list-style: none;
+  
 }
 /* ===== RESPONSIVE ===== */
 
@@ -285,7 +305,7 @@ footer{
   }
 
   .logo img { width: 60px; height: 60px; }
-  .menu-toggle { display: none; }
+  .menu-deroulant { display: none; }
 
   #menu-principal {
     grid-column: auto;

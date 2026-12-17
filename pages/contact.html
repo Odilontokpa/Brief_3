@@ -10,10 +10,15 @@
   <script src="../js/script.js" defer></script>
 </head>
 <body>
-  <header>
+  <header class="barNav">
+    <button class="menu-deroulant" type="button"
+            aria-controls="menu-principal" aria-expanded="false" hidden>
+      <span aria-hidden="true">☰ </span>Menu
+    </button>
     <a href="../index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
-      <ul>
+
+    <nav id="menu-principal" aria-label="Menu principal">
+      <ul class="menu">
         <li><a href="../index.html">Accueil</a></li>
         <li><a href="cartographie.html">Cartographie</a></li>
         <li><a href="fosse.html">Fosse pédologique</a></li>
@@ -27,6 +32,76 @@
 
   <main>
     <h1>Contact</h1>
+    <form action="" method="get">
+      <fieldset>
+        <legend>COORDONNEES CLIENT&nbsp;:</legend>
+          <label for=" name">Nom&nbsp;:</label>
+          <input type="text" id="name" name="Nom" required>
+          <label for="adress">Adresse&nbsp;:</label>
+          <input type="text" id="adress" name="adress" required>
+          <label for="tel">Telephone&nbsp;:</label>
+          <input type="tel" id="tel" name="tel">
+          <label for="email">E-mail&nbsp;:</label>
+          <input type="email" id="email" name="email" required>
+      </fieldset>
+
+      <section>
+        <p>REQUET DU CLIENT</p>
+      
+        <fieldset>
+          <legend>Votre profil&nbsp;:</legend>
+          <div>
+            <input type="radio" id="apprenant" name="profil" >
+            <label for="apprenant">Eleve (ou étudiant)</label>
+          </div>
+          <div>
+            <input type="radio" id="particulier" name="profil" >
+            <label for="particulier">Agriculteur</label>
+          </div>
+          <div>
+            <input type="radio" id="particulier" name="profil" >
+            <label for="particulier">Professionnel du domaine agricole</label>
+          </div>
+          <div>
+            <input type="radio" id="entreprise" name="profil" >
+            <label for="entreprise">Entreprise</label>
+          </div>
+          <div>
+            <input type="radio" id="particulier" name="profil" >
+            <label for="particulier">Autre</label>
+          </div>
+        </fieldset>
+        <div>
+          <label for="objet">Objet de la demande&nbsp;:</label>
+          <select id="selection">
+            <option value="">---Veuillez selectionner une option---</option>
+            <option value="option1">Coaching & mentorat</option>
+            <option value="option2">Analyse du sol</option>
+            <option value="option3">Cartographie par drone</option>
+            <option value="option4">Réalisation d'une fosse pédologique</option>
+            <option value="option5">Recommandation pour un projet agricole</option>
+          </select>
+          <div>
+          <label for="Culture">Culture concernée&nbsp;:</label>
+          <select id="selection">
+            <option value="">---Veuillez selectionner une option---</option>
+            <option value="option1">Tomate</option>
+            <option value="option2">Cacao</option>
+            <option value="option3">Hévea</option>
+            <option value="option4">Anacade</option>
+            <option value="option5">Palmier à huile</option>
+            <option value="option6">Canne à sucre</option>
+          </select>
+        </div>
+      </section>
+      <div>
+        <label for="story">Votre commentaire&nbsp;:</label><br>
+        <textarea id="messageClient" name="story" rows="3" cols="33">Saisissez votre message
+        </textarea>
+      </div>
+      <div class="submit"><input type="submit" value="Envoyer ma requête"></div>
+      
+    </form>
 
     <!-- TODO :
       Formulaire de contact amélioré : en plus du nom, de l'e-mail et du message,
@@ -37,7 +112,7 @@
   </main>
 
   <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
+    <p>CartoDrone · Brief 3 · Décembre 2026 · TOKPA Gonlesseu Odilon</p>
   </footer>
 </body>
 </html>

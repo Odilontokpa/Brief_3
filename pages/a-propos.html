@@ -10,10 +10,14 @@
   <script src="../js/script.js" defer></script>
 </head>
 <body>
-  <header>
+  <header class="barNav">
+    <button class="menu-deroulant" type="button"
+            aria-controls="menu-principal" aria-expanded="false" hidden>
+      <span aria-hidden="true">☰ </span>Menu
+    </button>
     <a href="../index.html">CartoDrone</a>
     <nav aria-label="Menu principal">
-      <ul>
+      <ul class="menu">
         <li><a href="../index.html">Accueil</a></li>
         <li><a href="cartographie.html">Cartographie</a></li>
         <li><a href="fosse.html">Fosse pédologique</a></li>
@@ -26,8 +30,34 @@
   </header>
 
   <main>
-    <h1>À propos</h1>
-
+    <section class="a-propos">
+      <p class="repere">A propos de nous</p>
+      <div  class="grille">
+        <div>
+          <strong>Qui sommes-nous ?</strong>
+          <p>Etudiants de la prémière promotion AgriTech de la Digital Farming School_DFS_Yamoussoukro.</p>
+        </div>
+        <di>
+        <strong>Contexte du projet</strong>
+        <p>
+          En tant que développeurs débutants et agronomes apprentis, nous avions pour mission de creer un site web de présentation pour un cours de pédologie.<br>
+          Ce site servira d'outil pédagogique pour les futurs apprenants qui pouront apprendre comment réaliser <b>une cartographie par drone,
+          une fosse pédologique et exploiter les informations</b> qu'elle peut fournir.<br>
+          Ainsi, il constituera un outil de recommandation aux agriculteurs basé sur les résultats de nos analyses.
+        </p>
+        </di>
+        <div class="a-propos-image">
+          <img src="../images/analyse.jpg" alt="terrain">
+        </div>
+        <div class="a-propos-image">
+          <img src="../images/Prepa.webp" alt="terrain">
+        </div>
+      </div>
+      <button class="b"><a href="contact.html">NOUS-CONTACTER</a></button>
+    
+    </section>
+    
+    
     <!-- TODO :
       Présentez-vous, le contexte du projet (formation, cours de pédologie),
       les partenaires du terrain, les sources de vos données et les crédits
@@ -35,8 +65,33 @@
     -->
   </main>
 
-  <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
+  <footer class="footer">
+    <div>
+      <p>CartoDrone · Brief 3 · Décembre 2026 · Gonlesseu Odilon TOKPA</p>
+    </div>
+    <div>
+      <strong>Nos partenaires du terrain</strong>
+          <ul>
+          <li>Tomede Ruth</li>
+          <li>Josue</li>
+          <li>Pagadougou</li>
+          <li>Diby Ebenezer</li>
+          <li>Toure Emmanuel</li>
+          <li>Mamadou Evelyne</li>
+        </ul>
+    </div>
+    <div>
+      <strong>Coordonnées</strong>
+        <ul>
+          <li>DFS, Yamoussoukro, CI</li>
+          <li>tokpaodilon05@gmail.com</li>
+          <li>+225 07 68 60 36 10</li>
+        </ul>
+    </div>
+    <di>
+      <p>Pour toutes vous questions, un projet, une demande de service ou conseils agricole, n'exitez pas de nous contacter.</p>
+    </di>
+    
   </footer>
 </body>
 </html>

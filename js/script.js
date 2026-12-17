@@ -19,7 +19,7 @@
 // =========================================================
 
 // ===== MENU =====
-const bouton = document.querySelector(".menu-toggle");
+const bouton = document.querySelector(".menu-deroulant");
 const menu = document.querySelector("#menu-principal");
 const mobile = window.matchMedia("(max-width: 960px)");
 
