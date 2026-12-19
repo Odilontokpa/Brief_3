@@ -181,7 +181,7 @@ img { display: block; max-width: 100%; }
   align-items: center;
   justify-content: center;
   min-height: 50px;
-  padding: 0 20px;
+  padding: 0 10px;
   border: 1px solid currentColor;
   border-radius: 6px;
   color: inherit;
@@ -204,7 +204,7 @@ img { display: block; max-width: 100%; }
 /*Apropos*/
 
 
-.a-propos-image imge { aspect-ratio: 342 / 283; }
+.a-propos-image img { aspect-ratio: 342 / 283; }
 
 .a-propos-image img{
   width: 100%;
@@ -237,13 +237,50 @@ img { display: block; max-width: 100%; }
   color: var(--encre);
 }
 
-.grille { gap: 24px; }
-
 .grille p {
   margin-top: 20px;
   color: var(--texte);
 }
 
+/*Cartographie*/
+
+.carto-image img{ aspect-ratio: 342 / 283; }
+
+.carto-image img{
+  width: 100%;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+
+.carto {
+  padding: 48px max(var(--marge), calc((100% - var(--largeur)) / 2));
+}
+
+.grille1 {
+  display: grid;
+  grid-template-columns:  minmax(0, 1fr);
+  align-items: center;
+}
+
+.grille1 {
+  gap: 28px;
+  background: var(--creme);
+  color: var(--encre);
+}
+
+.grille1 article {
+  background-color: #FFFFFF;
+  border-radius: 12px;
+  gap: 16px;
+  padding: 20px;
+}
+
+
+.grille1 p {
+  margin-top: 20px;
+  color: var(--texte);
+}
 
 
 .b--pleine {
@@ -280,7 +317,7 @@ textarea {
 
 footer{
   text-align: center;
-  padding: 50px 5px;
+  padding: 20px 22px;
   width: 100%;
   background-color: #F2E9D8;
   color: black;
@@ -327,9 +364,16 @@ footer{
   .intro-accueil,
   .a-propos { padding-block: 72px; }
 
+  .carto { padding-block: 72px; }
+
   .intro-accueil,
   .grille {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(28px, 4vw, 64px);
+  }
+
+  .grille1 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: clamp(28px, 4vw, 64px);
   }
 
