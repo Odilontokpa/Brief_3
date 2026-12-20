@@ -255,9 +255,15 @@ img { display: block; max-width: 100%; }
 
 .carto {
   padding: 48px max(var(--marge), calc((100% - var(--largeur)) / 2));
+  gap: 16px;
 }
 
-.grille1 {
+.carto p {
+  margin: 20px 0;
+}
+
+.grille1,
+.terrain {
   display: grid;
   grid-template-columns:  minmax(0, 1fr);
   align-items: center;
@@ -270,16 +276,17 @@ img { display: block; max-width: 100%; }
 }
 
 .grille1 article {
-  background-color: #FFFFFF;
+  background: var(--blanc);
   border-radius: 12px;
-  gap: 16px;
   padding: 20px;
+   max-height: 544px;
 }
 
 
 .grille1 p {
   margin-top: 20px;
   color: var(--texte);
+  gap: 16px;
 }
 
 
@@ -293,6 +300,15 @@ img { display: block; max-width: 100%; }
 
 .b--pleine:hover { background: var(--encre); }
 .b--pleine:focus-visible { outline-color: var(--vert); }
+
+.terrain {
+  display: flex;
+  gap: 25px;
+  padding: 25px;
+  margin: 20px;
+}
+
+
 
 
 
@@ -367,7 +383,8 @@ footer{
   .carto { padding-block: 72px; }
 
   .intro-accueil,
-  .grille {
+  .grille,
+  .terrain {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: clamp(28px, 4vw, 64px);
   }
@@ -387,6 +404,8 @@ footer{
 
   .drone img { aspect-ratio: 612 / 430; }
   .a-propos-image { aspect-ratio: 608 / 518; }
+  
+  
 }
 
 
