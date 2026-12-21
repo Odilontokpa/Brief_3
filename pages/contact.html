@@ -31,47 +31,39 @@
   </header>
 
   <main>
-    <h1>Contact</h1>
-    <form action="" method="get">
-      <fieldset>
-        <legend>COORDONNEES CLIENT&nbsp;:</legend>
-          <label for=" name">Nom&nbsp;:</label>
-          <input type="text" id="name" name="Nom" required>
-          <label for="adress">Adresse&nbsp;:</label>
-          <input type="text" id="adress" name="adress" required>
-          <label for="tel">Telephone&nbsp;:</label>
-          <input type="tel" id="tel" name="tel">
-          <label for="email">E-mail&nbsp;:</label>
-          <input type="email" id="email" name="email" required>
-      </fieldset>
-
-      <section>
-        <p>REQUET DU CLIENT</p>
-      
-        <fieldset>
-          <legend>Votre profil&nbsp;:</legend>
-          <div>
-            <input type="radio" id="apprenant" name="profil" >
-            <label for="apprenant">Eleve (ou étudiant)</label>
+    <section >
+      <p class="repere">Contact</p>
+      <form class="carto" action="" method="get">
+          <div >
+            <fieldset>
+              <legend>COORDONNEES CLIENT&nbsp;:</legend>
+              <label for=" name">Nom&nbsp;:</label>
+              <input type="text" id="name" name="Nom" required><br>
+              <label for="adress">Adresse&nbsp;:</label>
+              <input type="text" id="adress" name="adress" required><br>
+              <label for="tel">Telephone&nbsp;:</label>
+              <input type="tel" id="tel" name="tel"><br>
+              <label for="email">E-mail&nbsp;:</label>
+              <input type="email" id="email" name="email" required>
+            </fieldset>
           </div>
           <div>
-            <input type="radio" id="particulier" name="profil" >
-            <label for="particulier">Agriculteur</label>
+            <p>REQUET DU CLIENT</p>
+            <fieldset >
+            <legend>Votre profil&nbsp;:</legend>
+              <input type="radio" id="apprenant" name="profil" >
+              <label for="apprenant">Eleve (ou étudiant)</label>
+              <input type="radio" id="particulier" name="profil" >
+              <label for="particulier">Agriculteur</label>
+              <input type="radio" id="particulier" name="profil" >
+              <label for="particulier">Professionnel du domaine agricole</label>
+              <input type="radio" id="entreprise" name="profil" >
+              <label for="entreprise">Entreprise</label>
+              <input type="radio" id="particulier" name="profil" >
+              <label for="particulier">Autre</label>
+            </fieldset>
           </div>
-          <div>
-            <input type="radio" id="particulier" name="profil" >
-            <label for="particulier">Professionnel du domaine agricole</label>
-          </div>
-          <div>
-            <input type="radio" id="entreprise" name="profil" >
-            <label for="entreprise">Entreprise</label>
-          </div>
-          <div>
-            <input type="radio" id="particulier" name="profil" >
-            <label for="particulier">Autre</label>
-          </div>
-        </fieldset>
-        <div>
+  
           <label for="objet">Objet de la demande&nbsp;:</label>
           <select id="selection">
             <option value="">---Veuillez selectionner une option---</option>
@@ -93,14 +85,12 @@
             <option value="option6">Canne à sucre</option>
           </select>
         </div>
-      </section>
-      <div>
-        <label for="story">Votre commentaire&nbsp;:</label><br>
-        <textarea id="messageClient" name="story" rows="3" cols="33">Saisissez votre message
-        </textarea>
-      </div>
-      <div class="submit"><input type="submit" value="Envoyer ma requête"></div>
-      
+        <div>
+          <label for="story">Votre commentaire&nbsp;:</label><br>
+          <textarea id="messageClient" name="story" rows="3" cols="33">Saisissez votre message
+          </textarea>
+        </div>
+        <div class="submit"><input type="submit" value="Envoyer ma requête"></div>
     </form>
 
     <!-- TODO :
